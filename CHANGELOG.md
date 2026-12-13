@@ -30,6 +30,13 @@
 * **clean:** keep decorators, the comments and blank lines above, and comments that end a function body when `--comment-out` replaces an unused function or import, so uncommenting the block restores the original code.
 * **clean:** stop leaving a trailing comma when the last name of an import without parentheses is removed or commented out. `from os import getcwd, sep` became invalid Python, and `import os, sys` failed to edit.
 
+## [5.12.1](https://github.com/duriantaco/skylos/compare/v5.12.0...v5.12.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **clean:** preserve Python file line endings ([#1356](https://github.com/duriantaco/skylos/issues/1356)) ([71e60a7](https://github.com/duriantaco/skylos/commit/71e60a7b0ed358517ee8ba8949358c8eaaa181e9))
+
 ## [5.12.0](https://github.com/duriantaco/skylos/compare/v5.11.0...v5.12.0) (2026-12-11)
 
 
